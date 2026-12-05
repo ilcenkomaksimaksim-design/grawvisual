@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "visuals",
+  "version": "${version}",
+  "name": "Visuals",
+  "description": "Client visuals menu (Right Shift)",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.visuals.VisualsClient"] },
+  "mixins": ["visuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}
